@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan 11 - Checkbox Otomatis</title>
+  <script>
+    function hitung() {
+      var total = 0;
+      if (document.getElementById("kopi").checked) total += 15000;
+      if (document.getElementById("teh").checked) total += 10000;
+      if (document.getElementById("susu").checked) total += 12000;
+      document.getElementById("total").value = total;
+    }
+  </script>
+</head>
+<body>
+  <h1>Latihan 11: Checkbox dengan Perhitungan Otomatis</h1>
+  <form>
+    <input type="checkbox" id="kopi" value="15000" onclick="hitung()">Kopi (15000)<br>
+    <input type="checkbox" id="teh" value="10000" onclick="hitung()">Teh (10000)<br>
+    <input type="checkbox" id="susu" value="12000" onclick="hitung()">Susu (12000)<br><br>
+    Total: <input type="text" id="total" readonly>
+  </form>
+</body>
+</html>

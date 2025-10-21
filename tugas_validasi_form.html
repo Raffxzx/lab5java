@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas Validasi Form - Praktikum 5</title>
+  <script src="eksternal.js"></script>
+</head>
+<body>
+  <h1>Tugas: Validasi Form</h1>
+  <form name="formTugas" onsubmit="return validasi()">
+    <label>Nama:</label><br>
+    <input type="text" name="nama"><br><br>
+
+    <label>Email:</label><br>
+    <input type="text" name="email"><br><br>
+
+    <label>Umur:</label><br>
+    <input type="number" name="umur"><br><br>
+
+    <label>Alamat:</label><br>
+    <textarea name="alamat"></textarea><br><br>
+
+    <label>Jenis Kelamin:</label><br>
+    <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+    <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+    <input type="submit" value="Kirim">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
